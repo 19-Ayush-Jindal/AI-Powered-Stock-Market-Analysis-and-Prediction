@@ -9,9 +9,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "csvtojson": "^2.0.14",
     "next": "16.2.2",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "recharts": "^3.8.1",
+    "yahoo-finance2": "^3.14.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
